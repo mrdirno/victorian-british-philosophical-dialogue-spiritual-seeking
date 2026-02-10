@@ -1,0 +1,72 @@
+{
+  "book_id": "victorian-british-philosophical-dialogue-spiritual-seeking",
+  "title": "The Pressure of Withheld Sound",
+  "tagline": "In a world deafened by industry, two men wager a shilling on the existence of a listening God, embarking on a quest through the spiritual silence of the Victorian age.",
+  "target_words": 70341,
+  "actual_words": 70341,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Search for Divine Presence",
+    "Materialism vs. Transcendence",
+    "The Alienation of Industrial Progress",
+    "The Utility of Faith and Ideals"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Shilling for an Answer",
+      "words": 6394
+    },
+    {
+      "ch": 2,
+      "title": "The Impeccable House in Chelsea",
+      "words": 6394
+    },
+    {
+      "ch": 3,
+      "title": "The Slower, More Measured Tread",
+      "words": 6394
+    },
+    {
+      "ch": 4,
+      "title": "A River of Ochre Mud",
+      "words": 6394
+    },
+    {
+      "ch": 5,
+      "title": "The Valley's Grudging Exhalation",
+      "words": 6394
+    },
+    {
+      "ch": 6,
+      "title": "The Pressure of Withheld Sound",
+      "words": 6394
+    },
+    {
+      "ch": 7,
+      "title": "A Greasy, Particulate Mist",
+      "words": 6394
+    },
+    {
+      "ch": 8,
+      "title": "A Steam-Heated Coffin North",
+      "words": 6394
+    },
+    {
+      "ch": 9,
+      "title": "A Landscape of Smudged Impressions",
+      "words": 6394
+    },
+    {
+      "ch": 10,
+      "title": "The Sterility of Processed Words",
+      "words": 6394
+    },
+    {
+      "ch": 11,
+      "title": "The Screaming Insanity of Engines",
+      "words": 6394
+    }
+  ]
+}
